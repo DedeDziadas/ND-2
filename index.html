@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8">
+    <title>Išmanių namų vartotojo sąsaja</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="panel">
+
+
+    <!-- headeris -->
+    <div class="header">
+        <h1>Išmanių namų pultas</h1>
+    </div>
+
+    <!-- sviesa -->
+    <div class="section light">
+        <h2>Apšvietimas</h2>
+        <div id="lamp" class="lamp"></div>
+        <button id="lightBtn">Įjungti</button>
+    </div>
+
+    <!-- Temperatūra -->
+    <div class="section temp">
+        <h2>Šildymas</h2>
+        <div id="heating" class="heating"></div>
+        <button id="heatBtn">Įjungti</button>
+    </div>
+
+    <!-- Muzika -->
+
+    <div class="section music">
+        <h2>Muzika</h2>
+        <h3 id="musicState">Išjungta</h3>
+        <button id="musicBtn">Įjungti</button>
+    </div>
+
+    <!-- Durys -->
+    <div class="section doors">
+        <h2>Durų būklė</h2>
+        <h3 id="doorState">Užrakintos</h3>
+        <button id="doorBtn">Atrakinti</button>
+    </div>
+
+
+    <!--slideriai apacioj-->
+
+    <div class="slider-row">
+        
+        <div class="slider-box">
+        <h3>Ryškumas:</h3>
+        <input type="range" id="brightness" min="0" max="100" value="50">
+        </div>
+
+        <div class="slider-box">
+        <h3><span id="setTemp">22</span>°C</h3>
+        <input type="range" id="tempSet" min="5" max="30" value="20">
+        </div>
+
+        <div class="slider-box">
+        <h3>Garsumas:</h3>
+        <input type="range" id="volume" min="0" max="100" value="50">
+        </div>
+
+        <div class="slider-box">
+            <!-- tuscia  -->
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
